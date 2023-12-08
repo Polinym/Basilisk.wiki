@@ -4,7 +4,7 @@ So you want to start editing FE1? Good for you!
 First off, you need to download Basilisk, which you get from the main page here: https://github.com/Polinym/Basilisk
 There should be a green button in the top-right of Github that say "<> Code V". Click it, then click "Download Zip", and extract the zip file.
 
-##Patching
+## Patching
 The next thing is to patch your Fire Emblem: Ankoku Ryu to Hikari no Tsurugi ROM (the unmodified Japanese one) with the "Modded Patch" .IPS file included in the Basilisk zip folder. 
 
 I unfortunately can't add a download for the ROM without getting yelled at, so just search "fire emblem ankoku ryu rom" in DuckDuckGo or whatever search engine and find a trustworthy download site. <sub>Archive.org doesn't "officially" host copyrighted material, but...</sub>
@@ -17,7 +17,7 @@ With it created, you're ready to start up the application, which is "Basilisk.ex
 
 ![basalisk](https://github.com/Polinym/Basilisk/assets/87554464/8e01b2b8-b4a3-4e5d-98c7-031aef0aa83c)
 
-##Initial Set-up
+## Initial Set-up
 
 Your first task is to tell Basilisk where your base ROM is and where you want to store your projects. For that, use the following settings:
 
@@ -35,7 +35,7 @@ With those settings configured, it's time to save them so that Basilisk will rem
 
 Congrats! Your Project is now ready for compiling! When you're ready to compile your Project to your Project's ROM, use the **[Compile Project]** button to compile. Simple, right? Nevertheless, here's the lowdown on what the other buttons do.
 
-##Other Options
+## Other Options
 
 **[Open Project]**: Opens the current Project folder in your system's File Explorer, allowing you to get editing quicker.
 
