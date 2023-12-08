@@ -1,5 +1,15 @@
-So you want to start editing FE1? Good for you! 
+So you want to start editing FE1? Good for you!
 
+## Get an Emulator
+
+If you want actually play your ROM, you're going to need an emulator. You probably already have one if you're even reading this.
+Nevertheless, for editing FE1, you'll definitely want to have a debugging emulator so that you can edit things that Basilisk can't. For that, I'd highly reccomend that you use FCEUX, which is also the emulator that I use for this stuff, so yeah. It's tricked out with a whole bunch of debugging features that will aid you. You can get FCEUX from its site here: ( https://fceux.com/web/download.html ) or also on ROMHacking.net ( https://www.romhacking.net/utilities/689/ ).
+
+![fceux2](https://github.com/Polinym/Basilisk/assets/87554464/1e29237e-6522-4f30-9833-d5cdb5b0a675)
+
+If you don't like FCEUX for some reason, Mesen will probably also work, which you can get from its site ( https://www.mesen.ca/ ) or RHDN ( https://www.romhacking.net/utilities/1350/ )
+
+## Get Basilisk
 
 First off, you need to download Basilisk, which you get from the main page here: https://github.com/Polinym/Basilisk
 There should be a green button in the top-right of Github that say "<> Code V". Click it, then click "Download Zip", and extract the zip file.
