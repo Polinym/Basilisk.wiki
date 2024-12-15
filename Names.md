@@ -1,5 +1,3 @@
-# Names
-
 The text/names directory contains all the text for displaying the names of things in the game. They follow a very simple pattern where each line contains the index number for the given name, an equals sign, and the text data associated with that index. 
 
 Example: The playable unit names look like:
@@ -65,4 +63,12 @@ The names of the playable units. Value 0x34 (Saber) is unused in the vanilla gam
 **Values**: 0x01 - 0x35
 
 **Max Length**: 10
+
+### _terrain_
+
+The names of the terrain displayed briefly during battle to show what tiles the two units are standing on. The word "TERRAIN" itself it hard-coded into the ROM and not editable by Basilisk yet.
+
+**Values**: 0x00 - 0x0f
+
+**Max Length**: 8
 
