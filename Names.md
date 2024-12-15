@@ -14,6 +14,8 @@ In this example, the name "Mars" is tied to the index 0x01, "Sheeda" to 0x02, an
 
 You can change the text on the right side of the equals sign to be whatever you want, though each different file in names has its own length limit per name. Don't edit the values on the left side, and don't add any new lines either. 
 
+If you want to leave a value blank, my reccomendation is to replace the name text with an empty space ("01=Mars" -> "01= ") for each value you want to be blank. Basilisk will only store one copy of that space string in the ROM and all the new unused values will point to it. 
+
 ## Files in text/names
 
 ### _chapters_
@@ -42,9 +44,25 @@ The names of the enemy units in the game. Note that some values are unused, whic
 
 ### _items_
 
-The names of the items. Some values are unused here as well. 
+The names of the items. Some values are unused here as well. The three-letter control codes ([Swd], [Lnc], [B0w], etc.) are designed to be interpreted as the in-game icons for weapons. You can see all the available icon control codes in the tbl_eng.tbl file at the project root. You can get rid of them by deleted the square brackets and the characters inbetween the brackes. ("[Bok]Worm" -> "Worm").
 
-**Values**: 0x01 - 0x5x
+**Values**: 0x01 - 0x5c
 
-**Max Length**: (to-do)
+**Max Length**: 14
+
+### _location_
+
+During the ending sequence, if a unit fell in battle, the game will say that the unit fell in the battle at <location>. This names file contains the names of those locations, one for each chapter.
+
+**Values**: 0x00 - 0x18 (1 per chapter)
+
+**Max Length**: Should be the length of the textbox.
+
+### _names_
+
+The names of the playable units. Value 0x34 (Saber) is unused in the vanilla game.
+
+**Values**: 0x01 - 0x35
+
+**Max Length**: 10
 
