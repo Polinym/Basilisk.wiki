@@ -16,7 +16,7 @@ If you want to leave a value blank, my reccomendation is to replace the name tex
 
 ## Files in text/names
 
-### _chapters_
+### _chapters.txt_
 
 The names that display at the start of every chapter. 
 
@@ -24,7 +24,7 @@ The names that display at the start of every chapter.
 
 **Max Length**: Varies, depends on the size of the window drawn via the control code. (See the guide on scripts when it's written)
 
-### _classes_
+### _classes.txt_
 
 The names of the game's unit classes. Note: these are seperate from the class names displayed during the game's opening, which are found in text/intro/intro_names.txt. 
 
@@ -32,7 +32,7 @@ The names of the game's unit classes. Note: these are seperate from the class na
 
 **Max Length**: 13
 
-### _enemy_
+### _enemy.txt_
 
 The names of the enemy units in the game. Note that some values are unused, which I'll list later.
 
@@ -40,7 +40,7 @@ The names of the enemy units in the game. Note that some values are unused, whic
 
 **Max Length**: 13
 
-### _items_
+### _items.txt_
 
 The names of the items. Some values are unused here as well. The three-letter control codes ([Swd], [Lnc], [B0w], etc.) are designed to be interpreted as the in-game icons for weapons. You can see all the available icon control codes in the tbl_eng.tbl file at the project root. You can get rid of them by deleted the square brackets and the characters inbetween the brackes. ("[Bok]Worm" -> "Worm").
 
@@ -48,7 +48,7 @@ The names of the items. Some values are unused here as well. The three-letter co
 
 **Max Length**: 14
 
-### _location_
+### _location.txt_
 
 During the ending sequence, if a unit fell in battle, the game will say that the unit fell in the battle at <location>. This names file contains the names of those locations, one for each chapter.
 
@@ -56,7 +56,7 @@ During the ending sequence, if a unit fell in battle, the game will say that the
 
 **Max Length**: Should be the length of the textbox.
 
-### _names_
+### _names.txt_
 
 The names of the playable units. Value 0x34 (Saber) is unused in the vanilla game.
 
@@ -64,7 +64,7 @@ The names of the playable units. Value 0x34 (Saber) is unused in the vanilla gam
 
 **Max Length**: 10
 
-### _terrain_
+### _terrain.txt_
 
 The names of the terrain displayed briefly during battle to show what tiles the two units are standing on. The word "TERRAIN" itself it hard-coded into the ROM and not editable by Basilisk yet.
 
