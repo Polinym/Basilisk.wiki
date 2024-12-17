@@ -14,7 +14,7 @@ Example:
 
 ## Files in text/menus
 
-### _btl_cmds_
+### _btl_cmds.txt_
 
 The list of commands the player can select from when they press A over a non-tile unit. Contains one entry, with [#] acting as a linebreak.
 
@@ -24,7 +24,7 @@ The list of commands the player can select from when they press A over a non-til
 
 
 
-### _combat_
+### _combat.txt_
 
 The lines that display during battle animations. The names of characters and items that display as part of these lines are handled elsewhere by the code.
  
@@ -36,7 +36,7 @@ Note that the line for a critical hit (0x04) is hard-coded at another spot in th
 
 
 
-### _menus_
+### _menus.txt_
 
 This contains a bunch of miscellaneous strength used by various menus in the game. In the ROM, these lines are terminated by two different control codes in a seemingly random pattern. These control codes are included in this file as [S] and [#] to indicate the end of the string. Do not remove these from their respective lines or the text may not be handled properly by the game.
 
@@ -47,7 +47,7 @@ Since there's no discernable order to the organization of these lines, you'll ha
 **Max Length**: Depends on menu size
 
 
-### _preparations_
+### _preparations.txt_
 
 This is the text for the menu appears right before the preparations screen is opened. It uses [#] as a linebreak.
 
