@@ -12,6 +12,8 @@ Example:
 
 ...
 
+## Files in text/menus
+
 ### _btl_cmds_
 
 The list of commands the player can select from when they press A over a non-tile unit. Contains one entry, with [#] acting as a linebreak.
