@@ -1,4 +1,4 @@
-This page will cover all you need to know about placing units. Basalisk does not have a language for inserting units, instead units can be inserted into the rom using their raw bytestring. It looks scary, but in truth, the bytestring is just a super condensed way to store all unit info.
+This page will cover all you need to know about placing units. Basilisk does not have a language for inserting units, instead units can be inserted into the rom using their raw bytestring. It looks scary, but in truth, the bytestring is just a super condensed way to store all unit info.
 
 ## The Unit Bytestring
 
@@ -7,7 +7,7 @@ This page will cover all you need to know about placing units. Basalisk does not
 
 *Image ID: The bytestrings of all the players and enemies in chapter 1. Notice how the player unit bytestring is bigger than the enemy bytestrings.*
 
-The bytestring has all the data needed to place a unit. 
+The bytestring has all the data needed to place a unit. Each 2 letter space on the byte string is 1 byte. You could remember what each byte does and mean, but it's much more easy to use the...
 
 ## The Unit Maker
 
