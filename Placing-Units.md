@@ -46,7 +46,7 @@ Enemy AI in fe1 functions as such.
 * `AI_GUARD_POS`: Unit will stand still until an enemy is within range, then they will attack.
 * `AI_CHARGE`: Unit will move towards the closest enemy unit and attack. (I'm not sure what the difference between Charge and Approach Attack is. Just use charge.)
 * `AI_HEALER`: Unit will heal other enemies with staves. Only use this on staff wielding classes. 
-* `AI_CUDDLE`: Unit will surround themselves around a throne user (really not sure how this one works either)
+* `AI_CUDDLE`: Unit will surround themselves around your units, but not attack (not sure entirely what this one does)
 
 ## _reinforcements.txt_
 
@@ -56,6 +56,7 @@ Reinforcements.txt works just like enemies.txt does, except with 1 byte changed.
 
 The third byte from the right, A.K.A. the "Unknown Byte" is the turn the reinforcements spawn from.
 For example, in the image, the byte is 0x01. This means that this enemy will spawn on the turn 1 enemy phase.
+As of update 1.2 (12/14/2024), the "mystery byte" inside thingmaker.py is actually the byte telling you what turn to spawn in on! You can replace thingmaker.py's mystery byte with a turn byte, and the output will still function as intended.
 
 ## _spawns.txt_
 
